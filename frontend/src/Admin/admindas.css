@@ -1,0 +1,47 @@
+.admin-sec {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 20px;
+    margin: 20px;
+  }
+  .admin-main{
+    width: 100%;
+    background-color: white;
+  }
+  .admin-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    padding: 16px 20px;
+  
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+  .admin-sec h3 {
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: transparent;
+    transition: 0.3s ease;
+  }
+  
+  .admin-sec h3:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .admin-sec .active-tab {
+    background-color: rgb(72, 72, 228);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-weight: bold;
+  }
+  
+  .tab-content {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+   border-top :1px solid black
+  }
+  
+  

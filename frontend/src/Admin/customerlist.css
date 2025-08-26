@@ -1,0 +1,44 @@
+.customer-list-container{
+    width: 100%;
+    height: 100%;
+    background-color: #f0f0f0;
+}
+.customer-list-title{
+    font-size: 24px;
+    margin-top: 10px;
+   
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+}
+.customer-list-search{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
+.customer-list-search input{
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.customer-list-search button{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #007bff;
+}
+.customer-list-shop{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 10px;
+    background-color: #f0f0f0;
+
+}

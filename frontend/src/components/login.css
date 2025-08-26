@@ -1,0 +1,79 @@
+/* Center the page content */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f4f4;
+    padding: 20px;
+  }
+  
+  /* Title */
+  .login-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Login form box */
+  .login-form {
+    width: 100%;
+    max-width: 400px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  /* Form group container */
+  .login-input-container {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Label styling */
+  .login-form label {
+    font-weight: 500;
+    margin-bottom: 5px;
+  text-transform: capitalize;
+  font-family: 'Poppins', sans-serif;
+    color: #333;
+  }
+  
+  /* Input fields and select dropdown */
+  .login-input {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f3f3f3;
+    font-size: 14px;
+  }
+  
+  /* Role dropdown container */
+  .login-role {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Login button */
+  .login-button {
+    background-color: #000;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .login-button:hover {
+    background-color: #333;
+  }
+  
